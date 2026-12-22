@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T13:15:54.136Z",
+  "generatedAt": "2026-12-22T13:17:30.466Z",
   "input": "src/data/prompts.json",
   "stats": {
-    "analysed": 1554,
-    "published": 947,
+    "analysed": 1555,
+    "published": 948,
     "toTest": 249,
     "toConfirm": 357,
     "hidden": 1,
@@ -11,7 +11,7 @@
     "missingAlt": 0,
     "duplicateCandidates": 148,
     "blockingErrors": 0,
-    "warnings": 98
+    "warnings": 99
   },
   "issues": [
     {
@@ -672,6 +672,11 @@
       "severity": "warning",
       "code": "large-heavy",
       "message": "Grande image lourde : images/prompts/large/ENT-7M1X64BM.webp (680 Ko)"
+    },
+    {
+      "severity": "warning",
+      "code": "large-heavy",
+      "message": "Grande image lourde : images/prompts/large/carnet-mosaique-galets.webp (534 Ko)"
     },
     {
       "severity": "warning",

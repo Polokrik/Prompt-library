@@ -109,6 +109,40 @@
     "orientation": "landscape"
   },
   {
+    "id": "carnet-mosaique-galets",
+    "title": "Portrait en mosaïque de galets",
+    "prompt": "highly detailed pebble mosaic portrait of a beautiful woman, where the entire image is constructed from thousands of smooth natural stones and pebbles. The pebbles vary in size and color to form realistic facial features, hair, skin tones, and clothing patterns. The woman has long flowing hair and is wearing a richly patterned red traditional dress. The background is also composed of carefully arranged river stones creating a textured mosaic wall. Ultra-detailed stone texture, natural earthy colors, soft lighting, artistic stone mosaic craftsmanship, gemini photorealistic composition, 8k resolution, intricate pebble placement, handcrafted mosaic art style.",
+    "description": "Un portrait entièrement composé de milliers de galets de tailles et de couleurs variées : la matière et le geste (mosaïque faite main) donnent tout le style. Changez la robe, les cheveux ou le fond pour varier.",
+    "status": "published",
+    "categories": [
+      "Textures & matières",
+      "Portrait"
+    ],
+    "tags": [
+      "mosaïque",
+      "galets",
+      "pierre",
+      "portrait",
+      "artisanat"
+    ],
+    "language": "en",
+    "variants": [],
+    "source": {
+      "id": "carnet",
+      "label": "Ajout du Carnet",
+      "importedAt": "2026-12-22T00:00:00.000Z"
+    },
+    "image": {
+      "thumbnail": "images/prompts/thumbs/carnet-mosaique-galets.webp",
+      "large": "images/prompts/large/carnet-mosaique-galets.webp",
+      "alt": "Portrait en mosaïque de galets d'une femme souriante aux longs cheveux ondulés sombres, avec boucles d'oreilles dorées et robe rouge à motifs géométriques et floraux crème, devant un mur de galets gris et beiges.",
+      "width": 1024,
+      "height": 1536
+    },
+    "generator": "image 2.5 Copilot",
+    "orientation": "portrait"
+  },
+  {
     "id": "ext-103",
     "title": "Designer Presentation Board",
     "prompt": "An expert [DISCIPLINE] designer's presentation board for [SUBJECT] — [ICONIC FEATURES / ERA], featuring black-and-white 2D technical drawings with annotations and dimensions on the left, an exploded axonometric diagram revealing [KEY INTERNAL COMPONENTS / MATERIALS] in the center, and a photorealistic 3D render of [SUBJECT] in [ICONIC ENVIRONMENT / SCENE] on the right, with [LIGHTING / ATMOSPHERE / MOTION DETAILS]; visual style transitions from [TECHNICAL / ARCHIVAL TONES] to [EMOTIONAL / ATMOSPHERIC COLOR PALETTE], clean grid layout, museum-grade industrial design presentation, ultra-detailed cinematic realism, title block reading \"[TITLE] — [YEAR / VARIANT / TAGLINE]\".\n\nDIRECTION DÉTAILLÉE — Designer Presentation Board\nCes précisions complètent la demande ci-dessus ; ses contraintes explicites restent prioritaires.\n\nForme et fonction : Montrer une silhouette exploitable et des épaisseurs plausibles. Soigner les jonctions, coutures, fermetures, ouvertures ou commandes réellement présentes ; chaque détail doit avoir une place logique sur l’objet.\n\nPrésentation : Faire lire le produit avant ses accessoires. Préserver les arêtes et la face principale, avec des ombres de contact qui expliquent son appui. Les reflets révèlent les volumes sans cacher les détails ni les mentions fournies.\n\nMatériaux : Distinguer les propriétés des surfaces : rugosité, transparence, métal, fibres ou enduit. Garder une échelle de grain cohérente avec la taille du produit et éviter la même brillance sur tous les composants.",

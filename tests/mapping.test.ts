@@ -50,3 +50,15 @@ describe('mapping éditorial', () => {
     expect(finalizeEntry(entries[0]!, { verified: false }).entry.status).toBe('to-test');
   });
 });
+
+describe('ajouts personnels', () => {
+  it('normalise une fiche « carnet » sans rien inventer et refuse les identifiants invalides ou en double', async () => {
+    const { normalizeManual } = await import('../scripts/lib/normalize-manual.mts');
+    const base = { id: 'carnet-test', title: 'Test', prompt: 'a red fox', addedAt: '2026-12-22' };
+    const [{ entry }] = normalizeManual([base]);
+    expect(entry).toMatchObject({ id: 'carnet-test', source: { id: 'carnet' }, categories: [], tags: [], variants: [] });
+    expect(entry.source.author).toBeUndefined();
+    expect(() => normalizeManual([{ ...base, id: 'autre' }])).toThrow(/invalide/);
+    expect(() => normalizeManual([base, base])).toThrow(/double/);
+  });
+});

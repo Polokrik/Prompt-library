@@ -10,6 +10,7 @@ import { PATHS, SOURCE_IDS } from './lib/paths.mts';
 import { loadBatches } from './lib/sources.mts';
 import { normalizeExcel, type ExcelDraft } from './lib/normalize-excel.mts';
 import { normalizeExternal } from './lib/normalize-external.mts';
+import { normalizeManual } from './lib/normalize-manual.mts';
 import { applyMapping } from './lib/mapping.mts';
 import { resolveImage, readManifest } from './lib/images.mts';
 import { finalizeEntry, type NatureCap } from './lib/status.mts';
@@ -101,6 +102,15 @@ function main() {
     const file: NormalizedFile = { source: SOURCE_IDS.external, mode: batches.external.mode, entries, warnings };
     writeJson(path.join(PATHS.generated, `normalized-${SOURCE_IDS.external}.json`), file);
     summary.push(`external-initial : ${entries.length} fiches`);
+    warnings.forEach((w) => console.log(`  ⚠ ${w}`));
+  }
+  if (batches.manual) {
+    // Ajouts personnels : la personne fournit l'image et le prompt, le résultat est donc considéré comme vérifié.
+    const drafts: Draft[] = normalizeManual(batches.manual).map(({ entry }) => ({ entry }));
+    const { entries, warnings } = build(drafts, {}, 'carnet', true, descriptions);
+    const file: NormalizedFile = { source: SOURCE_IDS.manual, mode: 'full', entries, warnings };
+    writeJson(path.join(PATHS.generated, `normalized-${SOURCE_IDS.manual}.json`), file);
+    summary.push(`carnet : ${entries.length} fiches`);
     warnings.forEach((w) => console.log(`  ⚠ ${w}`));
   }
   if (summary.length === 0) {

@@ -15,6 +15,7 @@ export const PATHS = {
   excelMapping: p('imports', 'prompt-bible', 'mapping.json'),
   excelRawDir: p('imports', 'prompt-bible', 'raw'),
   manualImages: p('imports', 'images'),
+  manualEntries: p('imports', 'ajouts', 'ajouts.json'),
   descriptions: p('imports', 'descriptions.txt'),
   thumbs: p('public', 'images', 'prompts', 'thumbs'),
   large: p('public', 'images', 'prompts', 'large'),
@@ -24,4 +25,4 @@ export const PATHS = {
   dataDir: p('src', 'data'),
 };
 
-export const SOURCE_IDS = { external: 'external-initial', excel: 'prompt-bible' } as const;
+export const SOURCE_IDS = { external: 'external-initial', excel: 'prompt-bible', manual: 'carnet' } as const;

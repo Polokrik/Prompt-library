@@ -30,7 +30,7 @@ Le parcours (bibliothèque visuelle, fiches, copie du prompt) inspire ce projet 
 
 _Section générée par `npm run generate` à partir des rapports réels. Ne pas modifier à la main._
 
-Jeu de données actuellement publié : mode **full** — 1554 fiche(s) au total.
+Jeu de données actuellement publié : mode **full** — 1555 fiche(s) au total.
 
 ### La baie des images (`external-initial`)
 
@@ -43,6 +43,11 @@ Jeu de données actuellement publié : mode **full** — 1554 fiche(s) au total.
 - Fiches dans la bibliothèque : 424 (published : 8, to-test : 58, to-confirm : 357, hidden : 1)
 - Dernier import (date réelle) : 2026-10-27T15:56:39.064Z
 
+### Ajout du Carnet (`carnet`)
+
+- Fiches dans la bibliothèque : 1 (published : 1, to-test : 0, to-confirm : 0, hidden : 0)
+- Dernier import (date réelle) : 2026-12-22T00:00:00.000Z
+
 ### Journal des imports
 
 - **external-initial** (sample) — 2026-10-28T08:45:23.006Z — réussi : 30 entrée(s) importée(s) sur 1130 analysée(s)
@@ -50,7 +55,7 @@ Jeu de données actuellement publié : mode **full** — 1554 fiche(s) au total.
 - **prompt-bible** (sample) — 2026-10-27T15:35:08.100Z — réussi : 30 entrée(s) importée(s) sur 424 analysée(s)
   - Le classeur ne contient aucune image : toutes les fiches sont « sans image » tant que imports/images/<id>.* n’est pas alimenté.
   - 16 texte(s) sans Entrée_ID (fragments autonomes) non inclus dans le lot pilote ; ils ne deviennent pas des fiches.
-- **prompt-bible** (full) — 2026-12-22T13:15:44.604Z — réussi : 424 entrée(s) importée(s) sur 424 analysée(s)
+- **prompt-bible** (full) — 2026-12-22T13:17:12.881Z — réussi : 424 entrée(s) importée(s) sur 424 analysée(s)
   - Le classeur ne contient aucune image : toutes les fiches sont « sans image » tant que imports/images/<id>.* n’est pas alimenté.
   - 16 texte(s) sans Entrée_ID (fragments autonomes) conservés dans "fragments" du fichier brut ; ils ne deviennent pas des fiches.
 - **external-initial** (full) — 2026-10-28T08:57:24.315Z — réussi : 1130 entrée(s) importée(s) sur 1130 analysée(s)
