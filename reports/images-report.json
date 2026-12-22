@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-30T09:57:45.040Z",
+  "generatedAt": "2026-12-22T13:15:45.218Z",
   "mode": "full",
   "params": {
     "thumbnail": {
@@ -1018,7 +1018,12 @@
     "ENT-YH48GMW5"
   ],
   "heavyOutputs": [],
-  "unresolvedSourceFiles": [],
+  "unresolvedSourceFiles": [
+    {
+      "file": "imports/images/image 2.5 copilot.png",
+      "error": "aucune fiche pour « image 2.5 copilot »"
+    }
+  ],
   "warnings": [
     "93 fiche(s) ont plusieurs images : une seule est utilisée (image n° 1, puis les « archive »)."
   ],
