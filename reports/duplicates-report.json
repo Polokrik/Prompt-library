@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:15:49.441Z",
-  "entriesAnalysed": 1553,
+  "generatedAt": "2026-12-22T13:17:18.465Z",
+  "entriesAnalysed": 1554,
   "thresholds": {
     "near": 0.85,
     "probableVariant": 0.7
@@ -2915,26 +2915,6 @@
     {
       "type": "probable-variant",
       "ids": [
-        "ENT-OSLEIS6Z",
-        "ENT-CKJODO9R"
-      ],
-      "score": 0.75,
-      "reason": "Formulations voisines (similarité 0.75)",
-      "excerpts": [
-        {
-          "id": "ENT-OSLEIS6Z",
-          "text": "png white background, [subject], in the style of animated illustrations, [environment], full body, text-based --style raw --stylize 0"
-        },
-        {
-          "id": "ENT-CKJODO9R",
-          "text": "png white background, [subject], in the style of big tech illustrations, [environment], full body, text-based --style raw"
-        }
-      ],
-      "suggestion": "Possible variante d’une même idée ; à regrouper si pertinent."
-    },
-    {
-      "type": "probable-variant",
-      "ids": [
         "ENT-S3LVH090",
         "ENT-QDKZMJSF"
       ],
@@ -2968,6 +2948,26 @@
         {
           "id": "ENT-A3YV4KNJ",
           "text": "pixel art, knowledge, trends --style raw"
+        }
+      ],
+      "suggestion": "Possible variante d’une même idée ; à regrouper si pertinent."
+    },
+    {
+      "type": "probable-variant",
+      "ids": [
+        "ENT-OSLEIS6Z",
+        "ENT-CKJODO9R"
+      ],
+      "score": 0.75,
+      "reason": "Formulations voisines (similarité 0.75)",
+      "excerpts": [
+        {
+          "id": "ENT-OSLEIS6Z",
+          "text": "png white background, [subject], in the style of animated illustrations, [environment], full body, text-based --style raw --stylize 0"
+        },
+        {
+          "id": "ENT-CKJODO9R",
+          "text": "png white background, [subject], in the style of big tech illustrations, [environment], full body, text-based --style raw"
         }
       ],
       "suggestion": "Possible variante d’une même idée ; à regrouper si pertinent."

@@ -80,7 +80,7 @@ export function mergeEntries(lists: PromptEntry[][]): { entries: PromptEntry[]; 
 }
 
 function main() {
-  const files = [SOURCE_IDS.external, SOURCE_IDS.excel]
+  const files = [SOURCE_IDS.external, SOURCE_IDS.excel, SOURCE_IDS.manual]
     .map((s) => path.join(PATHS.generated, `normalized-${s}.json`))
     .filter(exists);
   if (files.length === 0) {

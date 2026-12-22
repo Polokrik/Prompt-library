@@ -23,5 +23,17 @@
       "hidden": 1
     },
     "importedAt": "2026-10-27T15:56:39.064Z"
+  },
+  {
+    "id": "carnet",
+    "label": "Ajout du Carnet",
+    "count": 1,
+    "byStatus": {
+      "published": 1,
+      "to-test": 0,
+      "to-confirm": 0,
+      "hidden": 0
+    },
+    "importedAt": "2026-12-22T00:00:00.000Z"
   }
 ]

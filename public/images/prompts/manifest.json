@@ -1,4 +1,12 @@
 {
+  "carnet-mosaique-galets": {
+    "width": 1024,
+    "height": 1536,
+    "sourceHash": "447fb3196ac475152500086b1c4032fa8d97532a",
+    "thumbBytes": 114540,
+    "largeBytes": 547266,
+    "generator": "image 2.5 Copilot"
+  },
   "ENT-2KVTXUFV": {
     "width": 1200,
     "height": 900,

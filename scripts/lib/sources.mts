@@ -4,6 +4,7 @@ import { exists, readJson } from './io.mts';
 import type { RawExcelBatch } from './normalize-excel.mts';
 import { externalEntryId, type RawExternalBatch } from './normalize-external.mts';
 import { excelId } from './ids.mts';
+import type { ManualEntry } from './normalize-manual.mts';
 import { SOURCE_IDS } from './paths.mts';
 import { safeFileStem } from './text.mts';
 
@@ -11,6 +12,8 @@ export interface Batches {
   mode: 'sample' | 'full' | 'mixed';
   excel?: RawExcelBatch;
   external?: RawExternalBatch;
+  /** Ajouts personnels (imports/ajouts/ajouts.json), toujours chargés en entier. */
+  manual?: ManualEntry[];
   notes: string[];
 }
 
@@ -32,10 +35,12 @@ export function loadBatches(forceSample = false): Batches {
   const excel = pick<RawExcelBatch>(PATHS.excelRawDir, 'excel', 'npm run import:excel:sample (ou import:excel)');
   const external = pick<RawExternalBatch>(PATHS.externalRawDir, 'external', 'npm run import:external:sample (accès réseau requis)');
   const modes = new Set([excel.mode, external.mode].filter(Boolean));
+  const manual = exists(PATHS.manualEntries) ? readJson<ManualEntry[]>(PATHS.manualEntries) : undefined;
   return {
     mode: modes.size === 1 ? [...modes][0]! : modes.size === 0 ? 'sample' : 'mixed',
     ...(excel.data ? { excel: excel.data } : {}),
     ...(external.data ? { external: external.data } : {}),
+    ...(manual?.length ? { manual } : {}),
     notes,
   };
 }
@@ -47,6 +52,7 @@ export function refEntries(batches: Batches): { id: string; title: string }[] {
     out.push({ id: safeFileStem(excelId(r.Entrée_ID, SOURCE_IDS.excel, '')), title: String(r['Titre'] ?? '') });
   }
   for (const e of batches.external?.entries ?? []) out.push({ id: safeFileStem(externalEntryId(e)), title: e.title ?? '' });
+  for (const e of batches.manual ?? []) out.push({ id: e.id, title: e.title });
   return out;
 }
 

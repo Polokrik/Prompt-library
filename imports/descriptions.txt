@@ -958,3 +958,4 @@ ext-140 | Planche de présentation d'un mobilier modulaire scandinave : trois co
 ext-141 | Packaging de thé premium asiatique : boîte cylindrique ornée d'une peinture de paysage, sceau rouge et idéogrammes, avec théière, tasse, feuilles de thé et étui vert.
 ENT-VNHZB48D | Photo en noir et blanc d'un panda en salopette et casquette assis dans un wagon de train, regardant par la fenêtre une usine fumante ; affiche et journal en caractères chinois, thermos sur la tablette.
 ENT-VNHZB48D-legacy | Ancienne version : un panda en veste de travail et casquette, assis dans un wagon et regardant par la fenêtre des voies ferrées et des cheminées d'usine, en noir et blanc.
+carnet-mosaique-galets | Portrait en mosaïque de galets d'une femme souriante aux longs cheveux ondulés sombres, avec boucles d'oreilles dorées et robe rouge à motifs géométriques et floraux crème, devant un mur de galets gris et beiges.
